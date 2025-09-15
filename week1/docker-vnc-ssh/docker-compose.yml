@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  ubuntu-desktop:
+    build: .
+    container_name: ubuntu-desktop
+    ports:
+      - "2222:22"   # SSH
+      - "5901:5901" # VNC (sau này cài VNC server trong container)
+    volumes:
+      - ./data:/home/dockeruser/data
